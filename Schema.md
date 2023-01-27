@@ -17,6 +17,19 @@
 * has_many cart_products
 * has_many favorites_products
 
+## `products`
+| column name  | data type  | details  |
+|---|---|---|
+| id  | bigint  | not_null, primary key  | 
+| name  | string  | not_null, indexed, unique  |
+| price  | float  | not_null, indexed  |
+| description  | string  | not_null   |
+| created_at  | datetime  |  not_null |
+| updated_at  | datetime  | not_null  |
+
+* index on name, unique: true
+* index on price
+
 ## `favorites_products`
 | column name  | data type  | details  |
 |---|---|---|
@@ -40,8 +53,8 @@
 | product_id  | bigint  | not_null, indexed, unique, foreign key  |
 | user_id  | bigint  | not_null, indexed, unique, foreign key |
 | rating  | int  | not_null |
-| comment | string | default '' |
-| image | string | default ''  |
+| comment | string | default empty |
+| image | string | default empty  |
 | created_at  | datetime  |  not_null |
 | updated_at  | datetime  | not_null  |
 
