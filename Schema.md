@@ -70,8 +70,6 @@
 | `created_at`  | datetime  |  not_null |
 | `updated_at`  | datetime  | not_null  |
 
-* index on `username, unique: true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
-* `has_many cart_products`
-* `has_many favorites_products`
+* index on `product_id, unique: true`
+* index on `cart_id, unique: true`
+* `has_many `cart_products`
