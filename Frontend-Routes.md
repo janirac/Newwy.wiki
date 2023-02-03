@@ -10,7 +10,7 @@
   * `ThriftSplash`
 * `/products`
   * `ProductIndex`
-    * `/products/product:id`
+    * `/products/:productid`
       * `Product`
 
 
