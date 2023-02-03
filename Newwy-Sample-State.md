@@ -74,13 +74,13 @@
         cart_items: {
             1: {
                 id: 1
-                product_id: 4,
+                productId: 4,
                 cartId: 7,
             },
 
             2: {
                 id: 2
-                product_id: 5,
+                productId: 5,
                 cartId: 6,
             }
         }
