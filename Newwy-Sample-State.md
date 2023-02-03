@@ -58,6 +58,31 @@
                 productId: 8,
                 rating: 4
             }
+        },
+
+        cart: {
+            4: {
+                id: 4,
+                userId: 7,
+            },
+
+            5: {
+                id: 5,
+                userId: 6,
+            }
+        },
+        cart_items: {
+            1: {
+                id: 1
+                product_id: 4,
+                cart_Id: 7,
+            },
+
+            2: {
+                id: 2
+                product_id: 5,
+                cart_Id: 6,
+            }
         }
     },
 
