@@ -60,3 +60,18 @@
 
 * `product_id` references `products`
 * `user_id` references `users`
+
+## `cart_items`
+| column name  | data type  | details  |
+|---|---|---|
+| `id`  | bigint  | not_null, primary key  | 
+| `product_id`  | bigint  | not_null, indexed, unique  |
+| `cart_id`  | bigint  | not_null, indexed, unique  |
+| `created_at`  | datetime  |  not_null |
+| `updated_at`  | datetime  | not_null  |
+
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many cart_products`
+* `has_many favorites_products`
