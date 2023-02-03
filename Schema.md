@@ -72,4 +72,16 @@
 
 * index on `product_id, unique: true`
 * index on `cart_id, unique: true`
-* `has_many `cart_products`
+* `has_one `cart`
+
+## `cart`
+| column name  | data type  | details  |
+|---|---|---|
+| `id`  | bigint  | not_null, primary key  | 
+| `user_id`  | bigint  | not_null, indexed, unique  |
+| `created_at`  | datetime  |  not_null |
+| `updated_at`  | datetime  | not_null  |
+
+* index on `user_id, unique: true`
+* `has_many `cart_items`
+* `user_id` references `users`
