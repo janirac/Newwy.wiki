@@ -3,13 +3,13 @@
 ## `users`
 | column name  | data type  | details  |
 |---|---|---|
-| id  | bigint  | not_null, primary key  | 
-| name  | string  | not_null, indexed, unique  |
-| email  | string  | not_null, indexed, unique  |
-| password_digest  | string  | not_null   |
-| session_token  | string  | not_null, indexed, unique  |
-| created_at  | datetime  |  not_null |
-| updated_at  | datetime  | not_null  |
+| `id`  | bigint  | not_null, primary key  | 
+| `name`  | string  | not_null, indexed, unique  |
+| `email`  | string  | not_null, indexed, unique  |
+| `password_digest`  | string  | not_null   |
+| `session_token`  | string  | not_null, indexed, unique  |
+| `created_at`  | datetime  |  not_null |
+| `updated_at`  | datetime  | not_null  |
 
 * index on username, unique: true
 * index on email, unique: true
@@ -20,12 +20,12 @@
 ## `products`
 | column name  | data type  | details  |
 |---|---|---|
-| id  | bigint  | not_null, primary key  | 
-| name  | string  | not_null, indexed, unique  |
-| price  | float  | not_null, indexed  |
-| description  | string  | not_null   |
-| created_at  | datetime  |  not_null |
-| updated_at  | datetime  | not_null  |
+| `id`  | bigint  | not_null, primary key  | 
+| `name`  | string  | not_null, indexed, unique  |
+| `price`  | float  | not_null, indexed  |
+| `description`  | string  | not_null   |
+| `created_at`  | datetime  |  not_null |
+| `updated_at`  | datetime  | not_null  |
 
 * index on name, unique: true
 * index on price
@@ -33,11 +33,11 @@
 ## `favorites_products`
 | column name  | data type  | details  |
 |---|---|---|
-| id  | bigint  | not_null, primary key  | 
-| product_id  | bigint  | not_null, indexed, unique, foreign key  |
-| user_id  | bigint  | not_null, indexed, unique, foreign key |
-| created_at  | datetime  |  not_null |
-| updated_at  | datetime  | not_null  |
+| `id`  | bigint  | not_null, primary key  | 
+| `product_id`  | bigint  | not_null, indexed, unique, foreign key  |
+| `user_id`  | bigint  | not_null, indexed, unique, foreign key |
+| `created_at`  | datetime  |  not_null |
+| `updated_at`  | datetime  | not_null  |
 
 * `product_id` references `products`
 * `user_id` references `users`
@@ -49,14 +49,14 @@
 ## `product_reviews`
 | column name  | data type  | details  |
 |---|---|---|
-| id  | bigint  | not_null, primary key  | 
-| product_id  | bigint  | not_null, indexed, unique, foreign key  |
-| user_id  | bigint  | not_null, indexed, unique, foreign key |
-| rating  | int  | not_null |
-| comment | string | default empty |
-| image | string | default empty  |
-| created_at  | datetime  |  not_null |
-| updated_at  | datetime  | not_null  |
+| `id`  | bigint  | not_null, primary key  | 
+| `product_id`  | bigint  | not_null, indexed, unique, foreign key  |
+| `user_id`  | bigint  | not_null, indexed, unique, foreign key |
+| `rating`  | int  | not_null |
+| `comment` | string | default empty |
+| `image` | string | default empty  |
+| `created_at`  | datetime  |  not_null |
+| `updated_at`  | datetime  | not_null  |
 
 * `product_id` references `products`
 * `user_id` references `users`
