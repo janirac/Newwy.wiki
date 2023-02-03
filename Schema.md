@@ -11,11 +11,11 @@
 | `created_at`  | datetime  |  not_null |
 | `updated_at`  | datetime  | not_null  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
-* has_many cart_products
-* has_many favorites_products
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many cart_products`
+* `has_many favorites_products`
 
 ## `products`
 | column name  | data type  | details  |
@@ -27,8 +27,8 @@
 | `created_at`  | datetime  |  not_null |
 | `updated_at`  | datetime  | not_null  |
 
-* index on name, unique: true
-* index on price
+* index on `name, unique: true`
+* index on `price`
 
 ## `favorites_products`
 | column name  | data type  | details  |
