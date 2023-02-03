@@ -1,3 +1,4 @@
+Welcome!
 # Newwy Design Documents
 
 * [Feature List](https://github.com/janirac/Newwy/wiki/feature-list)
